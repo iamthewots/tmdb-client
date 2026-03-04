@@ -1,0 +1,1 @@
+{"version":3,"file":"tmdb-error.d.ts","sourceRoot":"","sources":["../src/tmdb-error.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,6BAA6B,CAAC;AAEpE,qBAAa,SAAU,SAAQ,KAAK;IAEzB,OAAO,EAAE,gBAAgB;IACzB,UAAU,EAAE,MAAM;IAClB,cAAc,EAAE,MAAM;gBAFtB,OAAO,EAAE,gBAAgB,EACzB,UAAU,EAAE,MAAM,EAClB,cAAc,EAAE,MAAM;IAK/B,MAAM,CAAC,IAAI,CAAC,KAAK,EAAE,OAAO;CAS3B"}
